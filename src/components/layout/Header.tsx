@@ -1,8 +1,9 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { useTheme } from '../../context/ThemeContext';
-import { Option as Motion, Activity, Sun, Moon, Menu, X } from 'lucide-react';
+import { Sun, Moon, Menu, X } from 'lucide-react';
 import MobileMenu from './MobileMenu';
+import favicon from '../../assets/favicon.png';
 
 const Header: React.FC = () => {
   const { theme, toggleTheme } = useTheme();
@@ -44,7 +45,7 @@ const Header: React.FC = () => {
       <div className="container mx-auto px-4 py-3">
         <div className="flex items-center justify-between">
           <Link to="/" className="flex items-center space-x-2 text-primary-600 dark:text-primary-400">
-            <Activity size={28} strokeWidth={2} className="text-primary-600 dark:text-primary-400" />
+            <img src={favicon} alt="Med.ai Logo" className="w-8 h-8" />
             <span className="text-xl font-bold font-heading">Med.ai</span>
           </Link>
           

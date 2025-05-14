@@ -130,7 +130,7 @@ const HomePage: React.FC = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 viewport={{ once: true }}
-                className="relative bg-white dark:bg-gray-900 p-8 rounded-lg shadow-sm border border-gray-200 dark:border-gray-700 transition-all duration-300 hover:shadow-md"
+                className="relative bg-white dark:bg-gray-900 p-8 rounded-lg shadow-sm border border-gray-200 dark:border-gray-600 transition-all duration-300 hover:shadow-md"
               >
                 <div className="absolute -top-5 left-8 w-10 h-10 rounded-full bg-primary-600 text-white flex items-center justify-center font-bold text-lg">
                   {item.step}
@@ -143,8 +143,8 @@ const HomePage: React.FC = () => {
           
           <div className="mt-16 text-center">
             <Link
-              to="/signup"
-              className="inline-block px-8 py-4 text-base font-medium text-white bg-primary-600 hover:bg-primary-700 dark:bg-primary-500 dark:hover:bg-primary-600 rounded-md transition-colors duration-200 shadow-sm hover:shadow"
+              to="/health-dashboard"
+              className="inline-block px-8 py-4 text-base font-medium text-white bg-primary-600 hover:bg-primary-600 dark:bg-primary-500 dark:hover:bg-primary-600 rounded-md transition-colors duration-200 shadow-sm hover:shadow"
             >
               Get Started Today
             </Link>
@@ -200,14 +200,14 @@ const HomePage: React.FC = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 viewport={{ once: true }}
-                className="bg-gray-50 dark:bg-gray-800 p-8 rounded-lg border border-gray-200 dark:border-gray-700 transition-colors duration-300"
+                className="bg-gray-50 dark:bg-gray-800 p-8 rounded-lg border border-gray-200 dark:border-gray-600 transition-colors duration-300"
               >
                 <div className="mb-4 text-primary-600 dark:text-primary-400">
                   {[...Array(5)].map((_, i) => (
                     <span key={i} className="text-xl">★</span>
                   ))}
                 </div>
-                <p className="text-gray-700 dark:text-gray-300 mb-6 italic">"{testimonial.quote}"</p>
+                <p className="text-gray-600 dark:text-gray-300 mb-6 italic">"{testimonial.quote}"</p>
                 <div>
                   <p className="font-semibold text-gray-900 dark:text-white">{testimonial.name}</p>
                   <p className="text-sm text-gray-600 dark:text-gray-400">{testimonial.role}</p>
@@ -247,16 +247,16 @@ const HomePage: React.FC = () => {
             className="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4"
           >
             <Link
-              to="/signup"
-              className="px-8 py-4 text-base font-medium text-primary-600 bg-white hover:bg-gray-100 rounded-md transition-colors duration-200 shadow-sm hover:shadow"
+              to="/health-dashboard"
+              className="px-8 py-4 text-base font-medium text-white bg-primary-600 hover:bg-primary-600 dark:bg-primary-500 dark:hover:bg-primary-600 rounded-md transition-colors duration-200 shadow-sm hover:shadow"
             >
               Get Started Free
             </Link>
             <Link
-              to="/demo"
-              className="px-8 py-4 text-base font-medium text-white bg-transparent hover:bg-primary-700 border border-white rounded-md transition-colors duration-200"
+              to="/features"
+              className="px-8 py-4 text-base font-medium text-gray-600 dark:text-gray-300 bg-white dark:bg-gray-800 hover:bg-gray-100 dark:hover:bg-gray-600 rounded-md transition-colors duration-200 shadow-sm hover:shadow border border-gray-300 dark:border-gray-600"
             >
-              Request a Demo
+              Learn More
             </Link>
           </motion.div>
         </div>

@@ -1,0 +1,7 @@
+94:    return () => document.head.removeChild(style);
+522:          minute: '2-digit'
+549:            minute: '2-digit'
+616:  }, [messages, theme, setIsLoading]);
+618:  return (
+907:                    minute: '2-digit' 
+936:                  {new Date().toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' })}

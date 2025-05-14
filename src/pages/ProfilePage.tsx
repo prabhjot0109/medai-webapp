@@ -61,7 +61,7 @@ const ProfilePage: React.FC = () => {
                   </div>
                   
                   <div className="flex justify-end">
-                    <button className="py-2 px-4 bg-primary-600 hover:bg-primary-700 text-white rounded-md text-sm font-medium transition-colors duration-200">
+                    <button className="py-2 px-4 bg-primary-700 hover:bg-primary-700 text-white rounded-md text-sm font-medium transition-colors duration-200">
                       Save Changes
                     </button>
                   </div>

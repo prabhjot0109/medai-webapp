@@ -35,7 +35,7 @@ const DashboardPage: React.FC = () => {
                 <option>Last 90 days</option>
                 <option>Custom range</option>
               </select>
-              <button className="bg-primary-600 hover:bg-primary-700 text-white py-2 px-4 rounded-md text-sm font-medium transition-colors duration-200">
+              <button className="bg-primary-700 hover:bg-primary-700 text-white py-2 px-4 rounded-md text-sm font-medium transition-colors duration-200">
                 Export Data
               </button>
             </div>
