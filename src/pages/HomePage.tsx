@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Activity, Brain, HeartPulse, Stethoscope, Dna } from 'lucide-react';
+import { Brain, HeartPulse, Stethoscope, Dna } from 'lucide-react';
 import HeroSection from '../components/home/HeroSection';
 import FeatureCard from '../components/home/FeatureCard';
 
